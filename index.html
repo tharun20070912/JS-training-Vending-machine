@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vending machine</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <header style="display:inline-flexbox;"><h1>KT Vendors</h1><h2 onclick="document.location='#totals'" >🛒Cart&nbsp;</h2></header><hr>
+    <div id="main">
+         <h1 class="rowhead">Chocolates</h1>
+        <div class="rows" id="row1">
+            <!-- <div id='A1' class="prdcrd"></div>
+            <div id='A2' class="prdcrd"></div>
+            <div id='A3' class="prdcrd"></div>
+            <div id='A4' class="prdcrd"></div> -->
+        </div>
+        <h1 class="rowhead">Chips</h1>
+       <div class="rows" id="row2">
+             <!-- row number 2 -->
+        </div>
+        <h1 class="rowhead">Milkshakes</h1>
+        <div class="rows" id="row3">
+            <!-- row number 3 -->
+        </div> 
+        <h1 class="rowhead">Soft Drinks</h1>
+        <div class="rows" id="row4">
+            <!-- row number 4 -->
+        </div>
+
+        <div id="prdlist">
+            <h1 id="lists"></h1>
+        </div>
+
+        <div id="tot">
+            <h1 id="totals">MY CART TOTAL:</h1>
+        </div>
+        <button onclick="cash()">Cash</button>
+        <button onclick="payment()">G-pay</button>
+        <label>ENTER COUPEN CODE:<input type="number" id="coup"></label>
+        <button onclick="coupcode()">Apply offer</button>
+    </div>
+</body>
+</html>
