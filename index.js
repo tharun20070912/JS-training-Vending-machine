@@ -224,6 +224,11 @@ function payment() {
 }
 
 function afterpay() {
+     mycart.total = 0;
+    document.getElementById('totals').innerHTML = "MY CART TOTAL: ₹" + mycart.total;
+    mycart.products = [];
+    document.getElementById('lists').innerHTML =mycart.products;
+
 
     for(let i=1;i<=r1len;i++){
     products_r1[i-1].inCart = 0;
@@ -241,9 +246,4 @@ function afterpay() {
     products_r4[i-1].inCart = 0;
     document.getElementById('DD' + i).innerHTML = products_r4[0].inCart;
     }
-
-     mycart.total = 0;
-    document.getElementById('totals').innerHTML = "MY CART TOTAL: ₹" + mycart.total;
-    mycart.products = [];
-
 }
